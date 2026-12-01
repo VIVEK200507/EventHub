@@ -1,8 +1,9 @@
-🎉 EventHub – Event Management System
+EventHub – Event Management System
 
 EventHub is a full-featured, Flask-based event management system that enables users to discover, register for, and manage events, while allowing organizers to create and oversee events efficiently.
 
 The system is designed with a clean UI, secure authentication, and role-based access, making it suitable for academic projects, portfolios, and real-world use cases.
+live url: https://eventhub-jwer.onrender.com
 
 🚀 Features
 👤 User Management
